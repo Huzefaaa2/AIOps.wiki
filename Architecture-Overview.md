@@ -2,6 +2,10 @@
 
 > A high-level view of the hyper‑personalized multimodal AIOps agent.
 
+**Architecture Diagram**
+
+![d1](https://github.com/user-attachments/assets/e64f24c7-75f9-487f-a02a-97169eaa644e)
+
 **Layers**
 - **Multimodal Ingestion** — Logs (Log Analytics), Metrics (App Insights), Docs/Runbooks (Blob/AI Search), Screenshots (Vision), Voice (Speech‑to‑Text)
 - **Reasoning Core** — Azure OpenAI (LLM orchestrator with tool/function calls)
@@ -16,6 +20,3 @@
 4. LLM plans steps and safe actions (function calls).
 5. Guardrails check → remediation executed or escalated.
 6. RCA + status posted to **Microsoft Teams**.
-
-**Diagram source**
-- See the Mermaid diagram in the repo `README.md` (and your video assets).
